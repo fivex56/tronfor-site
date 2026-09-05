@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-27T00:18:58+00:00",
+  "updated": "2026-12-27T00:18:58Z",
+  "currency": "TRX",
+  "ttl_sec": 300,
+  "term": "1h",
+  "trx_usd": 0.28604,
+  "trx_usdt": 0.28604,
+  "products": [
+    {
+      "energy": 65000,
+      "term": "1h",
+      "price_trx": 1.74,
+      "price_usdt": 0.51,
+      "price_stars": 45
+    },
+    {
+      "energy": 131000,
+      "term": "1h",
+      "price_trx": 2.99,
+      "price_usdt": 0.88,
+      "price_stars": 75
+    }
+  ],
+  "items": [
+    {
+      "energy": 65000,
+      "price_trx": 1.74,
+      "price_usdt": 0.51,
+      "price_stars": 45,
+      "market_median": 2.665,
+      "dearer_count": 15
+    },
+    {
+      "energy": 131000,
+      "price_trx": 2.99,
+      "price_usdt": 0.88,
+      "price_stars": 75,
+      "market_median": 5.371,
+      "dearer_count": 15
+    }
+  ],
+  "energy_fee_sun": 100,
+  "burn_trx_65k": 6.5,
+  "bot": "https://t.me/tronfor_me_bot",
+  "pay": {
+    "address": "TNB1VXEURgMvAU4dGQ2H3sSSwKss6tMvxM",
+    "tolerance_pct": 6.0,
+    "max_trx": 20.0,
+    "memo": true,
+    "tokens": [
+      "TRX",
+      "USDT"
+    ],
+    "memo_tokens": [
+      "TRX"
+    ]
+  }
+}
